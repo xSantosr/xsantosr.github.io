@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <!-- CSP: sin scripts en línea, sin otros terceros que Google. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://accounts.google.com https://apis.google.com https://www.gstatic.com; style-src 'self' https://accounts.google.com https://www.gstatic.com; img-src 'self' data: https://*.google.com https://*.gstatic.com https://*.googleusercontent.com; frame-src https://accounts.google.com https://docs.google.com https://content.googleapis.com https://apis.google.com; connect-src 'self' https://accounts.google.com https://*.googleapis.com https://apis.google.com; base-uri 'none'; form-action 'none'">
+  <title>Elegir carpeta de Drive</title>
+  <link rel="stylesheet" href="picker.css">
+</head>
+<body>
+  <main>
+    <h1>Elegir la carpeta del espacio</h1>
+    <p id="msg">Vas a elegir en tu Drive la carpeta que te compartieron. La app Finanzas va a usar esta carpeta para guardar datos cifrados del espacio.</p>
+    <button id="pick" type="button" disabled>Elegir carpeta</button>
+    <p><a id="back" href="#" hidden>Volver a la app</a></p>
+  </main>
+  <script src="picker.js"></script>
+</body>
+</html>
